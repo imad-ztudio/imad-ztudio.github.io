@@ -1,0 +1,19 @@
+# مصادر الصور
+
+كل الصور من Unsplash، ورخصتها تسمح بالاستخدام التجاري: https://unsplash.com/license
+
+- r1.jpg: https://unsplash.com/photos/grilled-meat-and-vegetable-on-the-table-UC0HZdUitWY
+- r2.jpg: https://unsplash.com/photos/grilled-meat-skewers-with-fries-WHtVB-RiW2I
+- r3.jpg: https://unsplash.com/photos/grilled-meat-on-black-charcoal-grill-schAGL1WcC0
+- r4.jpg: https://unsplash.com/photos/middle-eastern-mezze-platter-dcgMs7GEj2M
+- r5.jpg: https://unsplash.com/photos/falafel-with-hummus-salad-pickles-and-bread-8GL78h6Y6RU
+- b1.jpg: https://unsplash.com/photos/brown-pastry-lot-mc-5rj9vi8Q
+- b2.jpg: https://unsplash.com/photos/tray-of-food-on-wooden-surface-cnktbiZJICw
+- b3.jpg: https://unsplash.com/photos/a-bunch-of-croissants-that-are-on-a-table-sqkXyyj4WdE
+- b4.jpg: https://unsplash.com/photos/croissant-on-top-of-stainless-steel-tray-lE5O9DktAQY
+- b5.jpg: https://unsplash.com/photos/a-pizza-sitting-on-top-of-a-plate-on-a-table-8IBCGOfrzvk
+- l1.jpg: https://unsplash.com/photos/a-gloved-hand-holding-a-test-tube-filled-with-liquid-fKC9eWRnlGY
+- l2.jpg: https://unsplash.com/photos/blood-collection-tubes-in-laboratory-rack-0jE8ynV4mis
+- l3.jpg: https://unsplash.com/photos/refill-of-liquid-on-tubes-pwcKF7L4-no
+- l4.jpg: https://unsplash.com/photos/scientist-using-pipette-in-laboratory-_N7I1JyPYJw
+- l5.jpg: https://unsplash.com/photos/white-microscope-on-top-of-black-table-gKUC4TMhOiY
